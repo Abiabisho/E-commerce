@@ -1,0 +1,35 @@
+/* ======================== WISHLIST PAGE STYLES ======================== */
+.wishlist-container { max-width: 1000px; margin: 0 auto; padding: 32px 24px; }
+.wishlist-title { display: flex; align-items: center; gap: 12px; font-size: 24px; font-weight: 800; color: var(--gray-800); margin-bottom: 28px; }
+.wishlist-title svg { color: #e74c3c; }
+.wishlist-count { font-size: 14px; font-weight: 500; color: var(--gray-400); margin-left: 4px; }
+.wishlist-loading { text-align: center; padding: 60px; color: var(--gray-500); }
+.wishlist-empty { text-align: center; padding: 80px 20px; }
+.wishlist-empty-icon { font-size: 56px; display: block; margin-bottom: 16px; }
+.wishlist-empty h3 { font-size: 18px; color: var(--gray-700); margin: 0 0 8px; }
+.wishlist-empty p { font-size: 14px; color: var(--gray-500); }
+
+.wishlist-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+
+.wishlist-card { background: var(--white); border-radius: var(--radius-lg); border: 1px solid var(--card-border); overflow: hidden; transition: all 0.3s; }
+.wishlist-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+
+.wishlist-card-image { position: relative; aspect-ratio: 1; overflow: hidden; cursor: pointer; }
+.wishlist-card-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+.wishlist-card:hover .wishlist-card-image img { transform: scale(1.05); }
+
+.wishlist-remove-btn { position: absolute; top: 10px; right: 10px; width: 30px; height: 30px; border-radius: 50%; background: rgba(0,0,0,0.5); border: none; color: white; cursor: pointer; display: flex; align-items: center; justify-content: center; opacity: 0; transition: all 0.2s; }
+.wishlist-card:hover .wishlist-remove-btn { opacity: 1; }
+.wishlist-remove-btn:hover { background: #e74c3c; transform: scale(1.1); }
+
+.wishlist-card-info { padding: 14px; }
+.wishlist-card-category { font-size: 11px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: 0.5px; }
+.wishlist-card-info h3 { font-size: 14px; font-weight: 700; color: var(--gray-800); margin: 6px 0 8px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.wishlist-card-price { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+.wishlist-price { font-size: 16px; font-weight: 800; color: var(--gray-800); }
+.wishlist-old-price { font-size: 13px; color: var(--gray-400); text-decoration: line-through; }
+
+.wishlist-cart-btn { width: 100%; padding: 10px; border: none; border-radius: var(--radius-sm); background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; font-size: 13px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; transition: all 0.2s; font-family: var(--font-family); }
+.wishlist-cart-btn:hover { transform: translateY(-1px); box-shadow: 0 4px 15px rgba(108, 92, 231, 0.3); }
+
+@media (max-width: 600px) { .wishlist-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } }

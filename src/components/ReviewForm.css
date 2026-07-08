@@ -1,0 +1,24 @@
+/* ======================== REVIEW FORM STYLES ======================== */
+.review-form-container { background: var(--white); border-radius: var(--radius-lg); padding: 24px; border: 1px solid var(--card-border); }
+.review-form-title { font-size: 18px; font-weight: 700; color: var(--gray-800); margin: 0 0 20px; }
+
+.review-stars-input { margin-bottom: 20px; }
+.review-stars-input label { display: block; font-size: 13px; font-weight: 600; color: var(--gray-600); margin-bottom: 8px; }
+.stars-row { display: flex; align-items: center; gap: 4px; }
+.star-btn { background: none; border: none; font-size: 28px; color: var(--gray-200); cursor: pointer; transition: all 0.15s; padding: 0 2px; }
+.star-btn.filled { color: #f9ca24; transform: scale(1.1); }
+.star-btn:hover { transform: scale(1.2); }
+.rating-text { margin-left: 12px; font-size: 13px; font-weight: 600; color: var(--gray-500); }
+
+.review-text-input { margin-bottom: 20px; position: relative; }
+.review-text-input label { display: block; font-size: 13px; font-weight: 600; color: var(--gray-600); margin-bottom: 8px; }
+.review-text-input textarea { width: 100%; padding: 12px 14px; border: 1px solid var(--gray-200); border-radius: var(--radius-md); font-family: var(--font-family); font-size: 14px; color: var(--gray-800); background: var(--gray-50); resize: vertical; transition: border-color 0.2s; box-sizing: border-box; }
+.review-text-input textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.1); }
+.char-count { position: absolute; bottom: 8px; right: 12px; font-size: 11px; color: var(--gray-400); }
+
+.review-form-actions { display: flex; justify-content: flex-end; gap: 12px; }
+.review-cancel-btn { padding: 10px 20px; border: 1px solid var(--gray-200); border-radius: var(--radius-md); background: transparent; color: var(--gray-600); font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.2s; font-family: var(--font-family); }
+.review-cancel-btn:hover { background: var(--gray-50); }
+.review-submit-btn { padding: 10px 24px; border: none; border-radius: var(--radius-md); background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; font-size: 14px; font-weight: 700; cursor: pointer; transition: all 0.2s; font-family: var(--font-family); }
+.review-submit-btn:hover { transform: translateY(-1px); box-shadow: 0 4px 15px rgba(108, 92, 231, 0.3); }
+.review-submit-btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; box-shadow: none; }

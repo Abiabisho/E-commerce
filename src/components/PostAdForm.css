@@ -1,0 +1,46 @@
+/* ======================== POST AD FORM STYLES ======================== */
+.postad-container { max-width: 700px; margin: 0 auto; padding: 32px 24px; }
+.postad-title { display: flex; align-items: center; gap: 12px; font-size: 24px; font-weight: 800; color: var(--gray-800); margin-bottom: 24px; }
+.postad-title svg { color: var(--accent); }
+.postad-empty { text-align: center; padding: 80px 20px; }
+.postad-empty-icon { font-size: 56px; display: block; margin-bottom: 16px; }
+
+/* Steps */
+.postad-steps { display: flex; justify-content: center; gap: 8px; margin-bottom: 32px; }
+.postad-step { display: flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 20px; background: var(--gray-50); border: 1px solid var(--gray-100); transition: all 0.3s; }
+.postad-step.active { background: linear-gradient(135deg, rgba(108,92,231,0.1), rgba(162,155,254,0.08)); border-color: var(--accent); }
+.postad-step.done { background: #d4edda; border-color: #28a745; }
+.postad-step-num { width: 24px; height: 24px; border-radius: 50%; background: var(--gray-200); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: var(--gray-600); }
+.postad-step.active .postad-step-num { background: var(--accent); color: white; }
+.postad-step.done .postad-step-num { background: #28a745; color: white; }
+.postad-step-label { font-size: 13px; font-weight: 600; color: var(--gray-600); }
+
+/* Form */
+.postad-form-section { background: var(--white); border: 1px solid var(--card-border); border-radius: var(--radius-lg); padding: 24px; display: flex; flex-direction: column; gap: 20px; }
+.postad-field { display: flex; flex-direction: column; gap: 6px; }
+.postad-field label { font-size: 13px; font-weight: 600; color: var(--gray-600); }
+.postad-field input, .postad-field textarea, .postad-field select { padding: 11px 14px; border: 1px solid var(--gray-200); border-radius: var(--radius-sm); font-size: 14px; color: var(--gray-800); font-family: var(--font-family); outline: none; transition: border-color 0.2s; background: var(--gray-50); }
+.postad-field input:focus, .postad-field textarea:focus, .postad-field select:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(108,92,231,0.1); }
+.field-hint { font-size: 11px; color: var(--gray-400); }
+.postad-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.image-url-input { margin-bottom: 8px; }
+.add-image-btn { padding: 8px; border: 1px dashed var(--gray-300); border-radius: var(--radius-sm); background: transparent; color: var(--accent); font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s; font-family: var(--font-family); }
+.add-image-btn:hover { background: rgba(108,92,231,0.05); }
+
+/* Review */
+.postad-review-card { background: var(--gray-50); border-radius: var(--radius-md); padding: 20px; }
+.postad-review-card h4 { margin: 0 0 16px; font-size: 16px; }
+.review-row { display: flex; gap: 8px; padding: 6px 0; font-size: 14px; color: var(--gray-700); border-bottom: 1px solid var(--gray-100); }
+.review-row span { color: var(--gray-500); min-width: 90px; }
+.review-desc { font-size: 13px; color: var(--gray-600); line-height: 1.5; margin: 8px 0 0; }
+
+/* Navigation */
+.postad-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 24px; }
+.postad-nav-right { display: flex; gap: 12px; }
+.postad-back-btn, .postad-cancel-btn { padding: 10px 20px; border: 1px solid var(--gray-200); border-radius: var(--radius-md); background: transparent; color: var(--gray-600); font-size: 14px; font-weight: 600; cursor: pointer; font-family: var(--font-family); transition: all 0.2s; }
+.postad-back-btn:hover, .postad-cancel-btn:hover { background: var(--gray-50); }
+.postad-next-btn, .postad-submit-btn { padding: 10px 24px; border: none; border-radius: var(--radius-md); background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; font-size: 14px; font-weight: 700; cursor: pointer; font-family: var(--font-family); transition: all 0.2s; }
+.postad-next-btn:hover, .postad-submit-btn:hover { transform: translateY(-1px); box-shadow: 0 4px 15px rgba(108,92,231,0.3); }
+.postad-submit-btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+
+@media (max-width: 600px) { .postad-row { grid-template-columns: 1fr; } .postad-steps { flex-wrap: wrap; } }

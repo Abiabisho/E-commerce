@@ -1,0 +1,42 @@
+/* ════════════════ SELL PAGE ════════════════ */
+.sell-container { max-width: 800px; margin: 0 auto; padding: 20px 16px 60px; }
+
+.sell-hero { text-align: center; padding: 36px 20px; background: linear-gradient(135deg, #1a1a2e, #16213e); border-radius: 16px; color: white; margin-bottom: 24px; }
+.sell-hero h1 { font-size: 28px; font-weight: 900; margin: 0 0 8px; }
+.sell-hero p { font-size: 15px; opacity: 0.8; margin: 0; }
+
+.sell-auth-prompt { text-align: center; padding: 24px; background: #fff3cd; border-radius: 12px; margin-bottom: 20px; }
+.sell-auth-prompt p { margin: 0 0 12px; font-size: 14px; color: #856404; }
+.sell-auth-btn { padding: 10px 28px; background: #e74c3c; color: white; border: none; border-radius: 8px; font-size: 14px; font-weight: 700; cursor: pointer; font-family: var(--font-family); }
+
+.sell-tabs { display: flex; gap: 0; border-bottom: 2px solid var(--gray-100); margin-bottom: 24px; }
+.sell-tab { flex: 1; padding: 14px; border: none; background: transparent; font-size: 15px; font-weight: 700; color: var(--gray-500); cursor: pointer; font-family: var(--font-family); border-bottom: 2px solid transparent; margin-bottom: -2px; transition: all 0.2s; }
+.sell-tab.active { color: #e74c3c; border-bottom-color: #e74c3c; }
+
+.sell-form { background: var(--white); border-radius: 12px; padding: 28px; border: 1px solid var(--card-border); }
+.sell-form-header { margin-bottom: 20px; }
+.sell-form-header h2 { font-size: 20px; font-weight: 800; color: var(--gray-800); margin: 0 0 4px; }
+.sell-form-header p { font-size: 13px; color: var(--gray-500); margin: 0; }
+
+.form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 16px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+.form-group.full { margin-bottom: 20px; }
+.form-group label { font-size: 13px; font-weight: 600; color: var(--gray-700); }
+.form-group input, .form-group select, .form-group textarea { padding: 10px 14px; border: 1px solid var(--gray-200); border-radius: 8px; font-family: var(--font-family); font-size: 14px; outline: none; background: var(--gray-50); color: var(--gray-800); transition: border-color 0.2s; }
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--accent); }
+.form-group textarea { resize: vertical; }
+
+.sell-submit-btn { width: 100%; padding: 14px; background: linear-gradient(135deg, #e74c3c, #c0392b); color: white; border: none; border-radius: 10px; font-size: 16px; font-weight: 800; cursor: pointer; font-family: var(--font-family); transition: all 0.2s; }
+.sell-submit-btn:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(231,76,60,0.3); }
+.sell-submit-btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+
+.sell-benefits { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 32px; }
+.benefit-card { text-align: center; padding: 20px 14px; background: var(--white); border-radius: 12px; border: 1px solid var(--card-border); }
+.benefit-card span { font-size: 28px; display: block; margin-bottom: 8px; }
+.benefit-card h4 { font-size: 14px; font-weight: 700; color: var(--gray-800); margin: 0 0 4px; }
+.benefit-card p { font-size: 12px; color: var(--gray-500); margin: 0; }
+
+@media (max-width: 768px) {
+  .form-grid { grid-template-columns: 1fr; }
+  .sell-benefits { grid-template-columns: repeat(2, 1fr); }
+}
